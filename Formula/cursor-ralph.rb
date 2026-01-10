@@ -38,6 +38,12 @@ class CursorRalph < Formula
         3. Run: cursor-ralph --plan
         4. Run: cursor-ralph --execute
 
+      For Context7 integration (library documentation):
+        mkdir -p ~/.config/cursor-ralph
+        echo 'CONTEXT7_API_KEY=your-key-here' > ~/.config/cursor-ralph/env
+
+        Or create a .env file in your project directory.
+
       For autonomous execution, install cursor-agent:
         curl https://cursor.com/install -fsS | bash
 
