@@ -1,8 +1,8 @@
 class CursorRalph < Formula
   desc "Autonomous AI agent loop for Cursor IDE"
   homepage "https://github.com/robert-fahey/wiggum"
-  url "https://github.com/robert-fahey/wiggum/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "1390e051109ad8adc2344cfe98a0240fad81d726e9d199a6d7109cc284c6cb73"
+  url "https://github.com/robert-fahey/wiggum/archive/refs/tags/v1.1.2.tar.gz"
+  sha256 "2af122a82dadabbe15187341fc5ca925404133fb364a94c4c732f68558971830"
   license "MIT"
 
   depends_on "jq"
