@@ -1,8 +1,8 @@
 class CursorRalph < Formula
   desc "Autonomous AI agent loop for Cursor IDE"
-  homepage "https://github.com/robert-fahey/wiggum"
-  url "https://github.com/robert-fahey/wiggum/archive/refs/tags/v1.2.2.tar.gz"
-  sha256 "c6b56b7482c8eab18da07cb6863bb59d9a055201fa7876592c42f8a256fc6a17"
+  homepage "https://github.com/robert-fahey/cursor-ralph"
+  url "https://github.com/robert-fahey/cursor-ralph/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
   license "MIT"
 
   depends_on "jq"
@@ -50,7 +50,7 @@ class CursorRalph < Formula
       For container mode (sandboxed execution):
         brew install --cask docker
 
-      Documentation: https://github.com/robert-fahey/wiggum
+      Documentation: https://github.com/robert-fahey/cursor-ralph
     EOS
   end
 
