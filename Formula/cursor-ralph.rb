@@ -2,7 +2,7 @@ class CursorRalph < Formula
   desc "Autonomous AI agent loop for Cursor IDE"
   homepage "https://github.com/robert-fahey/cursor-ralph"
   url "https://github.com/robert-fahey/cursor-ralph/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "22566e4bf77bc3ee17a63f38cf1deb343a3fa30a9b64041f619a8b9284bbcfd1"
   license "MIT"
 
   depends_on "jq"
